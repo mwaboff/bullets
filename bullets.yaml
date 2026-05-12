@@ -1,0 +1,261 @@
+# Resume bullets — single source of truth.
+# Schema:
+#   id:       required, unique, kebab-case
+#   text:     required, the bullet text
+#   tags:     required, lowercase kebab-case array
+#   role:     optional
+#   company:  optional, NOT rendered in the UI (kept for your reference)
+#   year:     optional, integer
+#   variants: optional, alternate phrasings (toggleable in the UI)
+#
+# Tags are auto-discovered — just use any string. Mix skills (python, sql, react)
+# with themes (leadership, metrics, cost-savings, cross-functional).
+
+# ---------- Capital One ----------
+
+- id: discover-migration-ownership
+  text: >-
+    Owned the design and execution of a zero-downtime migration of the bank
+    fraud case platform onto the Discover network, coordinating delivery across
+    engineering, SRE, product, and external vendors over 6 months.
+  tags: [leadership, cross-functional, fraud, migration, zero-downtime]
+  role: software-engineer
+  company: capital-one
+  year: 2025
+
+- id: fraud-app-redesign
+  text: >-
+    Architected a full-scale redesign of a 7-year-old fraud case management
+    system, introducing a configuration-driven action framework, a new case
+    lifecycle model, and self-healing retry queues. Now in active development
+    by successor teams.
+  tags: [architecture, fraud, modernization, resiliency, leadership]
+  role: software-engineer
+  company: capital-one
+  year: 2025
+  variants:
+    - "Architected redesign of 7-year-old fraud application to enable previously impossible features and support future consolidation; designed new infrastructure, state management logic, and resiliency patterns that leadership prioritized for immediate implementation."
+
+- id: fraud-vendor-migration
+  text: >-
+    Delivered $1M+ in annual savings and 30% higher model accuracy by leading
+    migration from a third-party fraud vendor to Capital One's in-house
+    detection model, implementing new Java/Spring Boot APIs and Kafka consumers.
+  tags: [java, spring-boot, kafka, fraud, cost-savings, metrics, leadership, cross-functional]
+  role: software-engineer
+  company: capital-one
+  year: 2023
+
+- id: camunda-throughput
+  text: >-
+    Diagnosed and resolved critical Camunda workflow bottlenecks at scale,
+    restoring end-to-end processing throughput by 75% in production.
+  tags: [java, camunda, performance, metrics, resiliency]
+  role: software-engineer
+  company: capital-one
+  year: 2025
+  variants:
+    - "Achieved 75% faster processing, 30% higher accuracy, and $1M+ annual savings by migrating fraud detection to an in-house model and optimizing Java and Python workflows."
+
+- id: dr-automation
+  text: >-
+    Redesigned and automated multi-regional disaster recovery, building
+    runbooks, alerts, and dashboards that cut recovery time 88% (to 15 minutes)
+    and saved 100+ engineering hours per month.
+  tags: [aws, resiliency, automation, observability, disaster-recovery, metrics, cost-savings]
+  role: software-engineer
+  company: capital-one
+  year: 2025
+  variants:
+    - "Saved 100+ engineering hours per month and cut average disaster recovery time 88% (down to 15 min) by building alerts, runbooks, dashboards, and automating the multi-regional failover processes."
+
+- id: ai-tooling-sme
+  text: >-
+    Served as a local subject-matter expert for AI-assisted development tools,
+    enabling broader adoption through internal documentation, agent definitions,
+    and team presentations that improved development velocity and consistency.
+  tags: [ai-tools, leadership, developer-experience, mentorship]
+  role: software-engineer
+  company: capital-one
+  year: 2026
+
+- id: discover-integration-team-lead
+  text: >-
+    Led team of 2 through integration of the bank fraud case platform with the
+    Discover network, securing migration of all bank accounts and supporting
+    4M+ transactions per hour.
+  tags: [leadership, fraud, migration, cross-functional, metrics]
+  role: software-engineer
+  company: capital-one
+  year: 2024
+
+- id: escalation-syncs
+  text: >-
+    Reduced escalations 60% by launching regular product/developer syncs,
+    providing assessments in stakeholder planning meetings, and improving
+    visibility into application performance and priorities.
+  tags: [cross-functional, leadership, metrics, observability]
+  role: software-engineer
+  company: capital-one
+  year: 2025
+
+- id: mysql-tokenization
+  text: >-
+    Tokenized millions of MySQL rows by engineering a zero-downtime strategy,
+    strengthening data privacy and maintaining PCI compliance.
+  tags: [mysql, compliance, data, zero-downtime, security]
+  role: software-engineer
+  company: capital-one
+  year: 2024
+
+- id: fullstack-overview
+  text: >-
+    Builds full-stack applications that process millions of transactions per
+    hour with Java, Spring Boot, MySQL, TypeScript, Angular, Kafka, Python,
+    and AWS. Writes automated tests using JUnit, Cucumber, and Jest.
+  tags: [java, spring-boot, mysql, typescript, angular, kafka, python, aws, junit, cucumber, jest, full-stack, testing]
+  role: software-engineer
+  company: capital-one
+  year: 2022
+
+- id: cross-team-vendor-removal
+  text: >-
+    Leads and implements cross-team initiatives to remove vendor dependencies.
+    Improved case accuracy by 30%, reduced response time by 50%, and saved the
+    company millions.
+  tags: [leadership, cross-functional, cost-savings, metrics, fraud]
+  role: software-engineer
+  company: capital-one
+  year: 2023
+
+- id: resiliency-maintenance
+  text: >-
+    Manages maintenance, framework and database upgrades, production support,
+    and resiliency automation initiatives to save over 30 hands-on hours per
+    month. Achieved by building testing UIs, automating vulnerability
+    mitigation, creating dashboards and alert monitors, and developing scripts
+    for frequent troubleshooting tasks.
+  tags: [resiliency, automation, observability, production-support, security, metrics]
+  role: software-engineer
+  company: capital-one
+  year: 2022
+
+- id: mentorship-capital-one
+  text: >-
+    Mentors engineers on best practices, writing scalable code, CI/CD
+    pipelines, Agile methodologies, and code review.
+  tags: [mentorship, leadership, ci-cd, agile]
+  role: software-engineer
+  company: capital-one
+  year: 2024
+
+- id: observability-advisor
+  text: >-
+    Advises teams on leading technologies, including application logging,
+    alerting, and monitoring solutions using AWS CloudWatch, Splunk, Datadog,
+    and New Relic.
+  tags: [observability, aws, splunk, datadog, new-relic, leadership]
+  role: software-engineer
+  company: capital-one
+  year: 2024
+
+# ---------- SevOne ----------
+
+- id: enterprise-contract-rescue
+  text: >-
+    Rescued $4M enterprise contract by coordinating cross-functional resolution
+    of critical product defects across customers, engineering, and leadership.
+  tags: [customer-facing, cross-functional, leadership, metrics]
+  role: senior-product-support-engineer
+  company: sevone
+  year: 2019
+  variants:
+    - "Rescued $4M enterprise contract by coordinating between customers, developers, and leadership to resolve critical product defects."
+
+- id: support-person-of-year-2020
+  text: >-
+    Earned 100% customer satisfaction and Support Person of the Year; cut
+    troubleshooting time 80% by building automation scripts in Bash,
+    JavaScript, and MySQL. Mentored junior engineers in databases, networking,
+    and customer service.
+  tags: [bash, javascript, mysql, automation, customer-facing, mentorship, metrics]
+  role: senior-product-support-engineer
+  company: sevone
+  year: 2020
+
+- id: troubleshooting-automation-2020
+  text: >-
+    Reduced troubleshooting time by 80% by developing automation scripts with
+    Bash, PHP, JavaScript, and MySQL.
+  tags: [bash, php, javascript, mysql, automation, metrics]
+  role: senior-product-support-engineer
+  company: sevone
+  year: 2020
+
+- id: support-person-of-year-2019
+  text: >-
+    Earned 100% customer satisfaction rating and reduced troubleshooting time
+    80% by developing automation scripts in Bash, JavaScript, and MySQL;
+    recognized as Support Person of the Year.
+  tags: [bash, javascript, mysql, automation, customer-facing, metrics]
+  role: senior-product-support-engineer
+  company: sevone
+  year: 2019
+
+- id: sevone-mentorship
+  text: >-
+    Mentored junior engineers in databases, networking fundamentals, and
+    customer service best practices.
+  tags: [mentorship, customer-facing, networking, databases]
+  role: senior-product-support-engineer
+  company: sevone
+  year: 2020
+
+# ---------- Freelance ----------
+
+- id: freelance-client-projects
+  text: >-
+    Delivered 30+ client projects including websites, browser extensions, and
+    automation scripts using Java, JavaScript, HTML, and CSS.
+  tags: [java, javascript, html, css, entrepreneurship, automation, frontend]
+  role: freelance-software-developer
+  company: freelance
+  year: 2015
+
+- id: freelance-tools-and-teaching
+  text: >-
+    Built developer tools and tutorials purchased by 400+ customers; taught
+    programming fundamentals, data structures, and algorithms using Java
+    and Python.
+  tags: [java, python, teaching, entrepreneurship]
+  role: freelance-software-developer
+  company: freelance
+  year: 2014
+
+- id: freelance-browser-extension
+  text: >-
+    Developed a multi-browser JavaScript extension and grew a community of
+    5,000 users, validating market viability with a freemium monetization
+    model.
+  tags: [javascript, entrepreneurship, product, metrics]
+  role: freelance-software-developer
+  company: freelance
+  year: 2014
+
+- id: freelance-tools-mods-tutorials
+  text: >-
+    Built tools, mods, and tutorials purchased by 400+ customers using Java,
+    Python, and JavaScript.
+  tags: [java, python, javascript, entrepreneurship]
+  role: freelance-software-developer
+  company: freelance
+  year: 2014
+
+- id: freelance-teaching
+  text: >-
+    Taught programming fundamentals, data structures, and algorithms to
+    students using Java and Python.
+  tags: [java, python, teaching]
+  role: freelance-software-developer
+  company: freelance
+  year: 2015

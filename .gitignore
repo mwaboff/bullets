@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+
+# Editor / IDE folders
+.vscode/
+.idea/
+*.swp
+*.swo
+.*.un~
+
+# OS junk
+ehthumbs.db
+desktop.ini

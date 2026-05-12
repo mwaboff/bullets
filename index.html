@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Ledger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead__head">
+        <p class="masthead__kicker">Personal Archive</p>
+        <h1 class="masthead__title">The Ledger</h1>
+        <p class="masthead__lede">
+          A working catalogue — filter, draft, copy.
+        </p>
+      </div>
+      <div class="masthead__counter" id="counter" aria-live="polite">Loading&hellip;</div>
+    </header>
+
+    <section class="controls" aria-label="Search and filters">
+      <div class="controls__search">
+        <span class="controls__search-prefix" aria-hidden="true">Search</span>
+        <input
+          id="search"
+          type="search"
+          placeholder="Find a bullet by word or phrase…"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Search bullets"
+        />
+        <button id="clear-filters" type="button" class="controls__clear" hidden>
+          Reset all filters
+        </button>
+      </div>
+
+      <div class="filter-row" id="row-tags">
+        <span class="filter-row__label">Tags</span>
+        <div id="tag-chips" class="chips chips--tags" role="group" aria-label="Filter by tag"></div>
+      </div>
+
+      <div class="filter-row" id="row-companies">
+        <span class="filter-row__label">Company</span>
+        <div id="company-chips" class="chips chips--companies" role="group" aria-label="Filter by company"></div>
+      </div>
+
+      <div class="filter-row" id="row-roles">
+        <span class="filter-row__label">Role</span>
+        <div id="role-chips" class="chips chips--roles" role="group" aria-label="Filter by role"></div>
+      </div>
+    </section>
+
+    <div id="error" class="error" hidden role="alert"></div>
+
+    <main class="layout">
+      <section class="column column--list" aria-labelledby="list-heading">
+        <h2 id="list-heading" class="column__heading">
+          <span class="column__heading-text">Entries</span>
+        </h2>
+        <ol id="bullet-list" class="bullet-list"></ol>
+      </section>
+
+      <aside
+        class="column column--selected"
+        id="selected-panel"
+        aria-labelledby="selected-heading"
+      >
+        <div class="selected-header">
+          <h2 id="selected-heading" class="column__heading">
+            <span class="column__heading-text">Drafted</span>
+          </h2>
+          <button
+            id="selected-overlay-close"
+            type="button"
+            class="link-button selected-close"
+            aria-label="Close drafted panel"
+          >
+            Close
+          </button>
+        </div>
+        <ol id="selected-list" class="selected-list"></ol>
+        <p id="selected-empty" class="selected-empty">
+          Check an entry to draft it here.<br />
+          Drag to reorder, then copy as one block.
+        </p>
+        <div class="selected-actions">
+          <button id="copy-all" type="button" class="button button--primary">
+            Copy all <span class="button__arrow" aria-hidden="true">→</span>
+          </button>
+          <button id="clear-selection" type="button" class="button button--ghost">
+            Clear
+          </button>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="colophon">
+      <p>Edit <code>bullets.yaml</code> to update the list.</p>
+    </footer>
+
+    <button
+      id="selected-toggle"
+      type="button"
+      class="selected-toggle"
+      aria-controls="selected-panel"
+      aria-expanded="false"
+    >
+      <span class="selected-toggle__label">Drafted</span>
+      <span class="selected-toggle__count"><span id="selected-toggle-count">0</span></span>
+    </button>
+  </body>
+</html>
